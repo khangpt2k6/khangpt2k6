@@ -27,18 +27,6 @@ Hi guys, I'm **Kevin**, or **Tuan Khang**, either way works. I study **Computer 
 I love working on **software infrastructure** and **AI automation**, and I'm on my way to becoming a Software Engineer.
 Off the keyboard, you'll find me watching movies or playing Honor of Kings and PUBG.
 
-<a id="arena"></a>
-
-## <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/owls/idea.png" height="44" align="middle" alt="" /> Arena.vie
-
-My interview practice platform, with an AI coding agent that helps you through each round. The code is private, so here is how it works.
-
-<p align="center">
-  <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/arena-overview.svg" width="100%" alt="Arena.vie architecture: eight steps from picking a round to a graded scorecard" />
-</p>
-
-## <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/owls/checklist.png" height="44" align="middle" alt="" /> Experience
-
 <table>
   <tr>
     <td width="50%" valign="top">
