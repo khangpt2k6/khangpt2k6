@@ -60,62 +60,6 @@ Off the keyboard, you'll find me watching movies or playing Honor of Kings and P
   <img src="https://skillicons.dev/icons?i=py,ts,js,go,java,cpp,react,nextjs,nodejs,fastapi,pytorch,postgres,redis,kafka,docker,kubernetes,aws,terraform,githubactions,linux&perline=10" alt="Tech stack" />
 </p>
 
-## <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/owls/cool.png" height="44" align="middle" alt="" /> My projects
-
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/DinhPhucLe/sentinel">Sentinel.ai</a></h3>
-      A hackathon project with my team: satellites on a 3D globe, with an AI agent that spots close approaches as they happen.<br/><br/>
-      <img src="https://img.shields.io/badge/Python-0B1B3F?style=flat-square&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/React-12306B?style=flat-square&logo=react&logoColor=white" alt="React" />
-      <img src="https://img.shields.io/badge/Three.js-1D4ED8?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-      <img src="https://img.shields.io/badge/Google%20ADK-2B5BB8?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/CostPilot">CostPilot</a></h3>
-      A gateway that keeps AI spending inside a budget, down to the last token.<br/><br/>
-      <img src="https://img.shields.io/badge/Java-0B1B3F?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Spring%20Boot-1D4ED8?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/Slipstream_CDC">Slipstream</a></h3>
-      Change one row in a database and watch it reach a live dashboard.<br/><br/>
-      <img src="https://img.shields.io/badge/Go-12306B?style=flat-square&logo=go&logoColor=white" alt="Go" />
-      <img src="https://img.shields.io/badge/Kafka-2B5BB8?style=flat-square&logo=apachekafka&logoColor=white" alt="Kafka" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/EventBus">EventBus</a></h3>
-      A small Kafka-style message bus I built to see what a queue really costs.<br/><br/>
-      <a href="https://khangpt2k6.github.io/EventBus/"><img src="https://img.shields.io/badge/Live%20demo-0B1B3F?style=flat-square&logo=githubpages&logoColor=white" alt="Live demo" /></a>
-      <img src="https://img.shields.io/badge/Go-1D4ED8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/UrbanFlow">UrbanFlow</a></h3>
-      A tiny simulated city where one badly timed traffic light can jam a whole street.<br/><br/>
-      <img src="https://img.shields.io/badge/Java-12306B?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/React-2B5BB8?style=flat-square&logo=react&logoColor=white" alt="React" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/NaviCV">NaviCV</a></h3>
-      Upload your resume and it finds the roles that fit you.<br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-0B1B3F?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/NLP-1D4ED8?style=flat-square" alt="NLP" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/dot-amber.svg" height="12" alt="" /> <a href="https://github.com/khangpt2k6/RustProxy">RustProxy</a></h3>
-      A reverse proxy in Rust that spreads traffic across servers.<br/><br/>
-      <img src="https://img.shields.io/badge/Rust-12306B?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-      <img src="https://img.shields.io/badge/gRPC-2B5BB8?style=flat-square" alt="gRPC" />
-    </td>
-  </tr>
-</table>
 
 ## <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/owls/coffee.png" height="44" align="middle" alt="" /> Contribution snake
 
@@ -127,11 +71,3 @@ Off the keyboard, you'll find me watching movies or playing Honor of Kings and P
   </picture>
 </p>
 
-## <img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/owls/wink.png" height="44" align="middle" alt="" /> Let's connect
-
-<p align="center">
-  <a href="https://tuka21.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/kvphan27"><img src="https://img.shields.io/badge/LinkedIn-12306B?style=for-the-badge" alt="LinkedIn" /></a>
-</p>
-
-<img src="https://github.com/khangpt2k6/khangpt2k6/raw/main/media/banner-footer.svg" width="100%" alt="" />
