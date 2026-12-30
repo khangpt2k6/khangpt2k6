@@ -9,7 +9,6 @@
 <p>
   <a href="https://tuka21.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-tuka21.vercel.app-1E3A8A?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0B1B3F" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/kvphan27"><img src="https://img.shields.io/badge/LinkedIn-Kevin%20Phan-1D4ED8?style=for-the-badge&labelColor=0B1B3F" alt="LinkedIn" /></a>
-  <a href="https://arenaofoop.vercel.app/"><img src="https://img.shields.io/badge/Arena.vie-Try%20it-2B5BB8?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0B1B3F" alt="Arena.vie" /></a>
 </p>
 
 <p>
